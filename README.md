@@ -19,3 +19,4 @@ Panamá, 2026
 4. [Actividades](04-Actividades/)
 5. [Material de Clases](05-Material-de-Clases/)
 6. [Conclusion Final](06-Conclusion-Final/)
+Portafolio final de Programación I — Segundo semestre 2026.
