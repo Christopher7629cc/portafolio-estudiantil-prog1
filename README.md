@@ -1,32 +1,21 @@
-# Portafolio Estudiantil Final — Programación 1
+# Universidad Tecnológica de Panamá
 
-Este es el repositorio **base/plantilla** para el Portafolio Estudiantil Final del curso de Programación 1.
+**Facultad de Ingeniería de Sistemas Computacionales**
 
-## Cómo usarlo
-1. Haz **fork** de este repositorio a tu cuenta de GitHub.
-2. Completa toda la estructura de carpetas con tu evidencia del semestre (ver instrucciones de la tarea en la plataforma del curso).
-3. Haz commits a medida que avances.
-4. La entrega es el repositorio en sí — no se sube nada a Teams/SharePoint.
+## Portafolio estudiantil final — Programación I
 
-## Fecha límite
-**15 de diciembre de 2026, 11:59 PM.** La calificación automática (autograde) toma el último commit antes de esa fecha; commits posteriores no se evalúan.
+**Estudiante:** Christopher Alexis Coronel Cadiz  
+**Grupo:** 1S3212  
+**Carrera:** Ciberseguridad  
+**Facilitador:** Víctor M. Sarmiento A.  
 
-## Autograde
-En cada `push` corre un workflow de GitHub Actions (`.github/workflows/autograde.yml`) que valida que tu portafolio tenga la estructura y los archivos completos. Revisa la pestaña **Actions** de tu fork para ver si tu entrega pasa o qué te falta.
+Panamá, 2026
 
-## Estructura requerida
-```
-01-Portada/
-02-Descripcion-del-Curso/
-03-Presentacion-General-del-Estudiante/
-04-Actividades/
-  Talleres/ (6)
-  Laboratorios/ (6)
-  Tareas/ (2)
-  Parciales/ (3, con reflexión escrita — son orales)
-  Trabajo-Semestral/
-05-Material-de-Clases/
-  Modulo-I/ Modulo-II/ Modulo-III/ (archivos exactos del curso)
-06-Conclusion-Final/
-```
-El autograde valida *estructura y completitud*. El contenido (código, reflexiones, trabajo semestral) lo revisa el profesor manualmente.
+## Índice
+
+1. [Portada](01-Portada/)
+2. [Descripcion del Curso](02-Descripcion-del-Curso/)
+3. [Presentacion General del Estudiante](03-Presentacion-General-del-Estudiante/)
+4. [Actividades](04-Actividades/)
+5. [Material de Clases](05-Material-de-Clases/)
+6. [Conclusion Final](06-Conclusion-Final/)
